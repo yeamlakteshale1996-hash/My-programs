@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #170d24;
+    color: white;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #241238;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+header h1 {
+    color: #d8a5ff;
+    font-size: 2.19rem;
+    margin-bottom: 0.94rem;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #0c0b0e;
+}
+
+/* ===== MAIN CONTENT ===== */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    color: #d8a5ff;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* ===== IMAGES ===== */
+main img {
+    display: block;
+    max-width: 100%;
+    width: 550px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 15px;
+}
+
+/* ===== HOMEPAGE ARTIST LIST ===== */
+main ul {
+    list-style: none;
+    max-width: 450px;
+    margin: 20px auto;
+}
+
+main ul li {
+    background-color: #35204b;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+/* ===== MUSIC PLAYER ===== */
+audio {
+    width: 90%;
+    max-width: 450px;
+    margin: 15px 0;
+}
+
+/* ===== ARTISTS PAGE TABLE ===== */
+table {
+    width: 100%;
+    max-width: 850px;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background-color: #28183a;
+}
+
+th, td {
+    border: 1px solid #8054a8;
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background-color: #6b3592;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #38234d;
+}
+
+tr:hover {
+    background-color: #0a090a;
+}
+
+/* ===== SEARCH BAR ===== */
+#search {
+    display: block;
+    width: 90%;
+    max-width: 350px;
+    padding: 12px;
+    margin: 20px auto;
+    border: 2px solid #a855f7;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+#search:focus {
+    border-color: #d8a5ff;
+}
+
+/* ===== CONTACT FORM ===== */
+form {
+    background-color: #28183a;
+    max-width: 500px;
+    width: 100%;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+form label {
+    display: block;
+    margin: 12px 0 6px;
+    color: #e6ccff;
+    font-weight: bold;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #8054a8;
+    border-radius: 7px;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+form input[type="checkbox"],
+form input[type="radio"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    background-color:#8054a8;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0a040f;
+}
+
