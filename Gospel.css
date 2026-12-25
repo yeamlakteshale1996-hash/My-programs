@@ -11,7 +11,7 @@ body {
     line-height: 1.6;
 }
 
-/* ===== HEADER ===== */
+
 header {
     background-color: #241238;
     padding: 25px 15px;
@@ -24,7 +24,7 @@ header h1 {
     margin-bottom: 0.94rem;
 }
 
-/* ===== NAVIGATION ===== */
+
 nav {
     display: flex;
     justify-content: center;
@@ -45,7 +45,7 @@ nav a:hover {
     color: #0c0b0e;
 }
 
-/* ===== MAIN CONTENT ===== */
+
 main {
     max-width: 1100px;
     margin: auto;
@@ -63,7 +63,7 @@ p {
     margin-bottom: 20px;
 }
 
-/* ===== IMAGES ===== */
+
 main img {
     display: block;
     max-width: 100%;
@@ -73,7 +73,7 @@ main img {
     border-radius: 15px;
 }
 
-/* ===== HOMEPAGE ARTIST LIST ===== */
+
 main ul {
     list-style: none;
     max-width: 450px;
@@ -87,14 +87,14 @@ main ul li {
     border-radius: 8px;
 }
 
-/* ===== MUSIC PLAYER ===== */
+
 audio {
     width: 90%;
     max-width: 450px;
     margin: 15px 0;
 }
 
-/* ===== ARTISTS PAGE TABLE ===== */
+
 table {
     width: 100%;
     max-width: 850px;
@@ -122,7 +122,7 @@ tr:hover {
     background-color: #0a090a;
 }
 
-/* ===== SEARCH BAR ===== */
+
 #search {
     display: block;
     width: 90%;
@@ -139,7 +139,7 @@ tr:hover {
     border-color: #d8a5ff;
 }
 
-/* ===== CONTACT FORM ===== */
+
 form {
     background-color: #28183a;
     max-width: 500px;
@@ -180,7 +180,7 @@ form textarea {
     resize: vertical;
 }
 
-/* ===== BUTTONS ===== */
+
 button {
     background-color:#8054a8;
     color: white;
@@ -194,5 +194,42 @@ button {
 
 button:hover {
     background-color: #0a040f;
+}
+
+footer {
+    background-color: #351158;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    
+}
+
+footer a {
+    color: #e3dfe6;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration:none;
+    color:#0a040f
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.social-links a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
